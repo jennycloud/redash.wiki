@@ -1,5 +1,3 @@
-## Running In Development
-
 Make sure redis is running
 ```sh
 redis-server
